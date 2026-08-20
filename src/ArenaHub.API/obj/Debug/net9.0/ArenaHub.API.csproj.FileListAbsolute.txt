@@ -88,3 +88,4 @@ D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.API\obj\Debug\net9.0\refint\Ar
 D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.API\obj\Debug\net9.0\ArenaHub.API.pdb
 D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.API\obj\Debug\net9.0\ArenaHub.API.genruntimeconfig.cache
 D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.API\obj\Debug\net9.0\ref\ArenaHub.API.dll
+D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.API\obj\Debug\net9.0\ArenaHub.API.sourcelink.json

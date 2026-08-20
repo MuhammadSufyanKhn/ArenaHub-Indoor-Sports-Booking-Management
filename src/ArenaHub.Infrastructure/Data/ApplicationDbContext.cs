@@ -54,6 +54,7 @@ namespace ArenaHub.Infrastructure.Data
                 entity.Property(e => e.Location).HasMaxLength(255).IsRequired();
                 entity.Property(e => e.HourlyRate).HasPrecision(18, 2).IsRequired();
                 entity.Property(e => e.ImageUrl).HasMaxLength(500);
+                entity.Ignore(e => e.UpdatedAt); // Ignore to stay 100% compatible with Day 1 SQL schema
 
                 entity.HasOne(e => e.Sport)
                       .WithMany(s => s.Turfs)
@@ -108,6 +109,7 @@ namespace ArenaHub.Infrastructure.Data
                 entity.Property(e => e.AdvanceAmount).HasPrecision(18, 2).IsRequired();
                 entity.Property(e => e.RemainingAmount).HasPrecision(18, 2).IsRequired();
                 entity.Property(e => e.Status).HasMaxLength(30).IsRequired();
+                entity.Ignore(e => e.UpdatedAt);
 
                 entity.HasOne(e => e.Customer)
                       .WithMany(c => c.Bookings)

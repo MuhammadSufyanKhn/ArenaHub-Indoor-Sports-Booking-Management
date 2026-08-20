@@ -13,3 +13,4 @@ D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.Infrastructure\obj\Debug\net9.
 D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.Infrastructure\obj\Debug\net9.0\refint\ArenaHub.Infrastructure.dll
 D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.Infrastructure\obj\Debug\net9.0\ArenaHub.Infrastructure.pdb
 D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.Infrastructure\obj\Debug\net9.0\ref\ArenaHub.Infrastructure.dll
+D:\.NET PROJECTS\Indoor Turf Booking\src\ArenaHub.Infrastructure\obj\Debug\net9.0\ArenaHub.Infrastructure.sourcelink.json

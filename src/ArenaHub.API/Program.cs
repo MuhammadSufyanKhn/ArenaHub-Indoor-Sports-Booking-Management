@@ -1,10 +1,12 @@
 using ArenaHub.Infrastructure;
+using ArenaHub.Service;
 using Microsoft.OpenApi.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add Infrastructure & EF Core Services
+// Add Infrastructure & Service Layers
 builder.Services.AddInfrastructureServices(builder.Configuration);
+builder.Services.AddApplicationServices();
 
 // Add services to the container.
 builder.Services.AddControllers();
