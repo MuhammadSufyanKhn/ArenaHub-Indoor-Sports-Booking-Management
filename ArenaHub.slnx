@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ArenaHub.API/ArenaHub.API.csproj" />
+    <Project Path="src/ArenaHub.Domain/ArenaHub.Domain.csproj" />
+    <Project Path="src/ArenaHub.Infrastructure/ArenaHub.Infrastructure.csproj" />
+    <Project Path="src/ArenaHub.Service/ArenaHub.Service.csproj" />
+  </Folder>
+</Solution>
