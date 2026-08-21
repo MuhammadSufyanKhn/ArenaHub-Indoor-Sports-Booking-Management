@@ -6,6 +6,7 @@ import { About } from './pages/About';
 import { Booking } from './pages/Booking';
 import { Gallery } from './pages/Gallery';
 import { CustomerReviews } from './pages/CustomerReviews';
+import { TurfDetails } from './pages/TurfDetails';
 import { AdminLayout } from './layouts/AdminLayout';
 import { AdminLogin } from './pages/AdminLogin';
 import { AdminDashboard } from './pages/AdminDashboard';
@@ -20,9 +21,12 @@ export function App() {
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="booking" element={<Booking />} />
+          <Route path="turfs/:id" element={<TurfDetails />} />
+          <Route path="turf/:id" element={<TurfDetails />} />
           <Route path="gallery" element={<Gallery />} />
           <Route path="customer-reviews" element={<CustomerReviews />} />
         </Route>
+
 
         {/* Isolated Protected Admin Portal Routes */}
         <Route path="/admin/login" element={<AdminLogin />} />
