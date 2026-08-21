@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArenaHub.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ae74e42e4b0f7e32e4fbf2591a77b31047a39d3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3cec939641145b9475e5605cf3a8faed89c2d59b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArenaHub.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArenaHub.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

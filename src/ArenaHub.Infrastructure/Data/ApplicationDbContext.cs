@@ -19,6 +19,8 @@ namespace ArenaHub.Infrastructure.Data
         public DbSet<Booking> Bookings => Set<Booking>();
         public DbSet<Payment> Payments => Set<Payment>();
         public DbSet<BlockedSlot> BlockedSlots => Set<BlockedSlot>();
+        public DbSet<TurfBlockedSlot> TurfBlockedSlots => Set<TurfBlockedSlot>();
+        public DbSet<TurfOperatingHour> TurfOperatingHours => Set<TurfOperatingHour>();
         public DbSet<Review> Reviews => Set<Review>();
         public DbSet<EmailLog> EmailLogs => Set<EmailLog>();
         public DbSet<Setting> Settings => Set<Setting>();
@@ -151,7 +153,7 @@ namespace ArenaHub.Infrastructure.Data
                       .IsRequired(false);
             });
 
-            // BlockedSlots Table Mapping
+            // BlockedSlots Table Mapping (Legacy)
             modelBuilder.Entity<BlockedSlot>(entity =>
             {
                 entity.ToTable("BlockedSlots");
@@ -160,6 +162,40 @@ namespace ArenaHub.Infrastructure.Data
 
                 entity.HasOne(e => e.Turf)
                       .WithMany(t => t.BlockedSlots)
+                      .HasForeignKey(e => e.TurfId)
+                      .OnDelete(DeleteBehavior.Cascade);
+            });
+
+            // TurfBlockedSlots Table Mapping (Day 8 Real Availability)
+            modelBuilder.Entity<TurfBlockedSlot>(entity =>
+            {
+                entity.ToTable("TurfBlockedSlots");
+                entity.HasKey(e => e.Id);
+                entity.Property(e => e.Reason).HasMaxLength(255);
+                entity.Property(e => e.Status).HasMaxLength(30).IsRequired();
+                entity.Property(e => e.CreatedBy).HasMaxLength(100);
+
+                entity.HasOne(e => e.Turf)
+                      .WithMany(t => t.TurfBlockedSlots)
+                      .HasForeignKey(e => e.TurfId)
+                      .OnDelete(DeleteBehavior.Cascade);
+
+                entity.HasOne(e => e.CreatedByAdmin)
+                      .WithMany(a => a.CreatedBlockedSlots)
+                      .HasForeignKey(e => e.CreatedByAdminId)
+                      .OnDelete(DeleteBehavior.SetNull)
+                      .IsRequired(false);
+            });
+
+            // TurfOperatingHours Table Mapping
+            modelBuilder.Entity<TurfOperatingHour>(entity =>
+            {
+                entity.ToTable("TurfOperatingHours");
+                entity.HasKey(e => e.Id);
+                entity.HasIndex(e => new { e.TurfId, e.DayOfWeek }).IsUnique();
+
+                entity.HasOne(e => e.Turf)
+                      .WithMany(t => t.TurfOperatingHours)
                       .HasForeignKey(e => e.TurfId)
                       .OnDelete(DeleteBehavior.Cascade);
             });
