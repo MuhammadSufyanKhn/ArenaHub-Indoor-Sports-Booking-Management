@@ -10,8 +10,10 @@ namespace ArenaHub.Service
         {
             services.AddScoped<ISportService, SportService>();
             services.AddScoped<ITurfService, TurfService>();
+            services.AddScoped<IAvailabilityService, AvailabilityService>();
 
             return services;
+
         }
     }
 }

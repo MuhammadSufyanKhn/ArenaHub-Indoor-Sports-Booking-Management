@@ -4,5 +4,7 @@
     <Project Path="src/ArenaHub.Domain/ArenaHub.Domain.csproj" />
     <Project Path="src/ArenaHub.Infrastructure/ArenaHub.Infrastructure.csproj" />
     <Project Path="src/ArenaHub.Service/ArenaHub.Service.csproj" />
+    <Project Path="src/ArenaHub.Tests/ArenaHub.Tests.csproj" />
   </Folder>
 </Solution>
+
